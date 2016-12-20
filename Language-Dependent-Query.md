@@ -46,3 +46,4 @@ So I needed a query like "give me all entries having the in my form selected loc
         </ON_EVENT>
     </RULES>
 
+So as a result, when I select english in my form, I get a dropdown with all entries marked with **EN** in the **element_lang** in its database entry. If I select the german form, I get all elements marked with **DE**.
