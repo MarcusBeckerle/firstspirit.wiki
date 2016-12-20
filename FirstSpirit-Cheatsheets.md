@@ -1,1 +1,0 @@
-I want to provide a small collection of code for some repeating tasks in FirstSpirit so I can just copy'n'paste.
